@@ -1,7 +1,6 @@
 package com.miniprimeflix.server;
 
 import com.miniprimeflix.model.Movie;
-import com.miniprimeflix.model.User;
 import com.miniprimeflix.service.*;
 
 import java.io.*;
