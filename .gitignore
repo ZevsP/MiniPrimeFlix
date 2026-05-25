@@ -1,0 +1,11 @@
+# Java build output
+out/
+*.class
+
+# IntelliJ / IDE
+.idea/
+*.iml
+
+# OS / editor temp
+.DS_Store
+Thumbs.db

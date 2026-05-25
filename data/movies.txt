@@ -1,0 +1,11 @@
+1;El Padrino;Crimen;175;1972
+2;Inception;Ciencia Ficcion;148;2010
+3;El Caballero de la Noche;Accion;152;2008
+4;Pulp Fiction;Crimen;154;1994
+5;Forrest Gump;Drama;142;1994
+6;Matrix;Ciencia Ficcion;136;1999
+7;Titanic;Romance;194;1997
+8;Gladiador;Accion;155;2000
+9;Parasitos;Drama;132;2019
+10;Interstellar;Ciencia Ficcion;169;2014
+11;Project Hail Mary;Ciencia Ficcion;156;2026
