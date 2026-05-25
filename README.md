@@ -232,4 +232,4 @@ taskkill /PID <PID> /F
 
 Proyecto educativo para aprender programacion en red con Java.
 
-**Autor:** Sergei Markov DAM
+Created by Sergei
