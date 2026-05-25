@@ -216,6 +216,7 @@ El proyecto incluye 10 peliculas de ejemplo:
 - Compruebe que el host sea correcto: `localhost` o `127.0.0.1`
 
 ### "Port already in use"
+
 ```bash
 # Linux/Mac
 lsof -i :5000
